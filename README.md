@@ -1,1 +1,1 @@
-# Chatbot-AI-student
+# KrishnaGPT: A Personalized LLM-Powered Study and Coding Assistant
